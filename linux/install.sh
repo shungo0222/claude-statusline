@@ -1,5 +1,5 @@
 #!/bin/bash
-# Install Claude Code statusline
+# Install Claude Code statusline (Linux)
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"

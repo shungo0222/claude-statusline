@@ -78,9 +78,9 @@ if [ -n "$COST" ] && [ "$COST" != "0" ]; then
 fi
 
 # Powerline characters
-SEP=$'\ue0b0'    # right-pointing triangle (transition between segments)
-CAP_L=$'\ue0b6'  # left round cap
-CAP_R=$'\ue0b4'  # right round cap
+SEP=$'\ue0b0'    # U+E0B0 right-pointing triangle
+CAP_L=$'\ue0b6'  # U+E0B6 left round cap
+CAP_R=$'\ue0b4'  # U+E0B4 right round cap
 
 # Determine context colors and build progress bar
 if [ -n "$REMAINING" ]; then
