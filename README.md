@@ -22,7 +22,7 @@ A Powerline-style status line for [Claude Code](https://docs.anthropic.com/en/do
 ## Installation
 
 ```bash
-git clone <repo-url> ~/workspaces/personal/claude-statusline
+git clone https://github.com/shungo0222/claude-statusline.git ~/workspaces/personal/claude-statusline
 cd ~/workspaces/personal/claude-statusline
 ./install.sh
 ```
